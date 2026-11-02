@@ -4,7 +4,7 @@
 
 1. Co to jest i po co (1-2 zdania).
 Git diff pozwala na śledzenie zmian plików, które są obecnie w working directory, a porównywane są z werjsami ze staging area.
-Git diff --staged pozwala na śledzenie zmian plików, które są obcenie w staging area, porównywane są z commitem.
+Git diff --staged pozwala na śledzenie zmian plików, które są obcenie w staging area, porównywane są z ostatnim commitem.
 
 2. Mój własny przykład kodu.
 ```

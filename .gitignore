@@ -1,0 +1,19 @@
+# Zależności i wyniki budowania
+node_modules/
+dist/
+coverage/
+.angular/
+
+# Sekrety
+.env
+.env.*
+!.env.example
+
+# Prawdziwe dane finansowe: nigdy do repozytorium
+dane/*
+!dane/README.md
+
+# System i edytor
+.DS_Store
+Thumbs.db
+*.log
