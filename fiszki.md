@@ -20,3 +20,5 @@ Format:
 
 **P:** Dlaczego kwot pieniędzy nie przechowuje się jako `number` w JS/TS?
 **O:** Liczby zmiennoprzecinkowe mają błędy zaokrągleń (`0.1 + 0.2 = 0.30000000000000004`). Używa się `Decimal` (tworzonego ze stringa) albo groszy jako liczb całkowitych.
+
+Sprawdzam
