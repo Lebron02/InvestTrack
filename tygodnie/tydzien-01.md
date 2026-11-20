@@ -195,21 +195,21 @@ function logPrice(price: number): void {
 
 ### Kodowanie ręczne (1,5h), plik `cwiczenia/tydzien-01/dzien2.ts`
 
-- [ ] **Ćwiczenie 1:** `calculateTransactionValue(quantity, price)` zwraca wartość transakcji. Sprawdź: `(10, 234.4)` daje `2344`.
-- [ ] **Ćwiczenie 2:** `formatPLN(amount)` zwraca tekst w formacie `2 344,00 zł`. Podpowiedź: wyszukaj `Intl.NumberFormat` na MDN.
-- [ ] **Ćwiczenie 3:** `sumAll(values: number[])` napisz dwa razy: raz pętlą `for...of`, raz przez `reduce`.
-- [ ] **Ćwiczenie 4:** `isProfitable(buyPrice, sellPrice, commission)` zwraca `true`, jeśli sprzedaż po odjęciu prowizji daje zysk.
-- [ ] **Ćwiczenie 5 (czytanie błędów):** celowo zrób 3 błędy typów (zły typ argumentu, zły typ zwracany, brakujący argument). Przepisz komunikaty błędów do notatki i wyjaśnij każdy własnymi słowami.
+- [*] **Ćwiczenie 1:** `calculateTransactionValue(quantity, price)` zwraca wartość transakcji. Sprawdź: `(10, 234.4)` daje `2344`.
+- [*] **Ćwiczenie 2:** `formatPLN(amount)` zwraca tekst w formacie `2 344,00 zł`. Podpowiedź: wyszukaj `Intl.NumberFormat` na MDN.
+- [*] **Ćwiczenie 3:** `sumAll(values: number[])` napisz dwa razy: raz pętlą `for...of`, raz przez `reduce`.
+- [*] **Ćwiczenie 4:** `isProfitable(buyPrice, sellPrice, commission)` zwraca `true`, jeśli sprzedaż po odjęciu prowizji daje zysk.
+- [*] **Ćwiczenie 5 (czytanie błędów):** celowo zrób 3 błędy typów (zły typ argumentu, zły typ zwracany, brakujący argument). Przepisz komunikaty błędów do notatki i wyjaśnij każdy własnymi słowami.
 
 ### Kodowanie z AI (1h)
 
-- [ ] Tryb REVIEW na `dzien2.ts`.
-- [ ] Popraw kod ręcznie według uwag.
-- [ ] Tryb TUTOR: "Kiedy w TypeScript pisać typ zwracany funkcji jawnie, a kiedy nie? Podaj argumenty za i przeciw."
+- [*] Tryb REVIEW na `dzien2.ts`.
+- [*] Popraw kod ręcznie według uwag.
+- [*] Tryb TUTOR: "Kiedy w TypeScript pisać typ zwracany funkcji jawnie, a kiedy nie? Podaj argumenty za i przeciw."
 
 ### Zamknięcie dnia
 
-- [ ] Dziennik, 3 fiszki, commit (`cwiczenia/tydzien-01`; `node_modules` nie powinno być w `git status`!).
+- [*] Dziennik, 3 fiszki, commit (`cwiczenia/tydzien-01`; `node_modules` nie powinno być w `git status`!).
 
 ---
 
@@ -298,22 +298,22 @@ git log --oneline --graph --all       # zobacz historię jako graf
 
 Pracuj na gałęzi: `git switch -c feature/typy-domenowe`.
 
-- [ ] **Ćwiczenie 1:** w `cwiczenia/tydzien-01/typy.ts` zdefiniuj i wyeksportuj `Currency`, `TransactionType`, `Instrument`, `Transaction` (bez podglądania przykładu powyżej, potem porównaj).
-- [ ] **Ćwiczenie 2:** w `dane.ts` utwórz tablicę `transactions: Transaction[]` z poprawnymi wierszami pliku [dane-przyklad/xtb-przyklad.csv](../dane-przyklad/xtb-przyklad.csv) (ręcznie przepisane; pomiń wiersze błędne i duplikat, rozpoznasz je).
-- [ ] **Ćwiczenie 3:** `filterBySymbol(transactions, symbol)` zwraca transakcje danego instrumentu.
-- [ ] **Ćwiczenie 4:** `getByType(transactions, type)` zwraca tylko kupna albo tylko sprzedaże. Parametr `type` ma typ `TransactionType`, nie `string`. Dlaczego to lepsze?
-- [ ] **Ćwiczenie 5:** `heldQuantity(transactions, symbol)`: kupno dodaje, sprzedaż odejmuje. Dla `AAPL.US` wynik to `3`.
-- [ ] **Ćwiczenie 6:** commit na gałęzi, merge do `main`, usuń gałąź, zobacz `git log --oneline --graph --all`.
-- [ ] **Ćwiczenie 7:** learngitbranching, sekcja "Wstęp", poziomy 2-3 (branch i merge).
+- [*] **Ćwiczenie 1:** w `cwiczenia/tydzien-01/typy.ts` zdefiniuj i wyeksportuj `Currency`, `TransactionType`, `Instrument`, `Transaction` (bez podglądania przykładu powyżej, potem porównaj).
+- [*] **Ćwiczenie 2:** w `dane.ts` utwórz tablicę `transactions: Transaction[]` z poprawnymi wierszami pliku [dane-przyklad/xtb-przyklad.csv](../dane-przyklad/xtb-przyklad.csv) (ręcznie przepisane; pomiń wiersze błędne i duplikat, rozpoznasz je).
+- [*] **Ćwiczenie 3:** `filterBySymbol(transactions, symbol)` zwraca transakcje danego instrumentu.
+- [*] **Ćwiczenie 4:** `getByType(transactions, type)` zwraca tylko kupna albo tylko sprzedaże. Parametr `type` ma typ `TransactionType`, nie `string`. Dlaczego to lepsze?
+- [*] **Ćwiczenie 5:** `heldQuantity(transactions, symbol)`: kupno dodaje, sprzedaż odejmuje. Dla `AAPL.US` wynik to `3`.
+- [*] **Ćwiczenie 6:** commit na gałęzi, merge do `main`, usuń gałąź, zobacz `git log --oneline --graph --all`.
+- [*] **Ćwiczenie 7:** learngitbranching, sekcja "Wstęp", poziomy 2-3 (branch i merge).
 
 ### Kodowanie z AI (1h)
 
-- [ ] Tryb REVIEW na `typy.ts` i funkcjach z ćwiczeń 3-5.
-- [ ] Tryb PAIR (Agent): "Napisz funkcję `groupBySymbol(transactions)` zwracającą obiekt, w którym kluczem jest symbol, a wartością tablica transakcji." Przeczytaj diff i zapytaj o każdą linię, której nie rozumiesz. Zwróć uwagę na typ zwracany, bo to wstęp do `Record` z tygodnia 2.
+- [*] Tryb REVIEW na `typy.ts` i funkcjach z ćwiczeń 3-5.
+- [*] Tryb PAIR (Agent): "Napisz funkcję `groupBySymbol(transactions)` zwracającą obiekt, w którym kluczem jest symbol, a wartością tablica transakcji." Przeczytaj diff i zapytaj o każdą linię, której nie rozumiesz. Zwróć uwagę na typ zwracany, bo to wstęp do `Record` z tygodnia 2.
 
 ### Zamknięcie dnia
 
-- [ ] Dziennik, 3 fiszki, commit.
+- [*] Dziennik, 3 fiszki, commit.
 
 ---
 
