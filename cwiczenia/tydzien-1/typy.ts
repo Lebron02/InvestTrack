@@ -1,3 +1,5 @@
+import type Decimal from "decimal.js"
+
 export type Currency = "PLN" | "EUR" | "USD"
 export type TransactionType = "BUY" | "SELL" 
 
@@ -14,8 +16,8 @@ export interface Transaction {
     executedAt: Date, 
     symbol: string,
     quantity: number,
-    price: number,
+    price: Decimal,
     currency: Currency,
-    commission: number
+    commission: Decimal
 }
 

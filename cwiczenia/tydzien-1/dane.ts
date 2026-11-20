@@ -1,3 +1,4 @@
+import Decimal from "decimal.js"
 import type { Transaction } from "./typy"
 
 
@@ -7,9 +8,9 @@ export const transactions: Transaction[] = [
         type: "BUY",
         symbol: "AAPL.US",
         quantity: 10,
-        price: 234.4,
+        price: new Decimal("234.4"),
         currency: "USD",
-        commission: 0,
+        commission: new Decimal("0"),
         executedAt: new Date("2025-01-15T10:32:11"),
       },
       {
@@ -17,9 +18,9 @@ export const transactions: Transaction[] = [
         type: "BUY",
         symbol: "CDR.PL",
         quantity: 20,
-        price: 121.5,
+        price: new Decimal("121.5"),
         currency: "PLN",
-        commission: 0,
+        commission: new Decimal("0"),
         executedAt: new Date("2025-02-03T15:45:02"),
       },
       {
@@ -27,9 +28,9 @@ export const transactions: Transaction[] = [
         type: "BUY",
         symbol: "AAPL.US",
         quantity: 5,
-        price: 227.8,
+        price: new Decimal("227.8"),
         currency: "USD",
-        commission: 0,
+        commission: new Decimal("0"),
         executedAt: new Date("2025-03-10T16:01:47"),
       },
       {
@@ -37,9 +38,9 @@ export const transactions: Transaction[] = [
         type: "BUY",
         symbol: "VWCE.DE",
         quantity: 8,
-        price: 126.32,
+        price: new Decimal("126.32"),
         currency: "EUR",
-        commission: 0,
+        commission: new Decimal("0"),
         executedAt: new Date("2025-03-21T09:15:30"),
       },
       {
@@ -47,9 +48,9 @@ export const transactions: Transaction[] = [
         type: "SELL",
         symbol: "AAPL.US",
         quantity: 12,
-        price: 211.25,
+        price: new Decimal("211.25"),
         currency: "USD",
-        commission: 0,
+        commission: new Decimal("0"),
         executedAt: new Date("2025-05-12T17:20:05"),
       },
       {
@@ -57,9 +58,9 @@ export const transactions: Transaction[] = [
         type: "BUY",
         symbol: "MSFT.US",
         quantity: 3,
-        price: 462.97,
+        price: new Decimal("462.97"),
         currency: "USD",
-        commission: 1.5,
+        commission: new Decimal("1.5"),
         executedAt: new Date("2025-06-02T11:05:44"),
       },
       {
@@ -67,9 +68,9 @@ export const transactions: Transaction[] = [
         type: "SELL",
         symbol: "CDR.PL",
         quantity: 20,
-        price: 150.1,
+        price: new Decimal("150.1"),
         currency: "PLN",
-        commission: 0,
+        commission: new Decimal("0"),
         executedAt: new Date("2025-07-08T14:33:12"),
       },
       {
@@ -77,9 +78,9 @@ export const transactions: Transaction[] = [
         type: "SELL",
         symbol: "VWCE.DE",
         quantity: 3,
-        price: 138.94,
+        price: new Decimal("138.94"),
         currency: "EUR",
-        commission: 0,
+        commission: new Decimal("0"),
         executedAt: new Date("2025-10-14T15:59:59"),
       },
 ]
