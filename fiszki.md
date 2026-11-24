@@ -22,3 +22,5 @@ Format:
 **O:** Liczby zmiennoprzecinkowe mają błędy zaokrągleń (`0.1 + 0.2 = 0.30000000000000004`). Używa się `Decimal` (tworzonego ze stringa) albo groszy jako liczb całkowitych.
 
 **P:** Dlaczego kwota w API jako string, nie jako JSON number?
+
+**P:** Partial<Record<Currency, Decimal>> — co oznacza od środka?

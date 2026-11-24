@@ -174,7 +174,8 @@ Każdy tydzień ma trzy ścieżki: **technologia**, **projekt** i **AI**. Checkb
 
 Uzupełniam w każdą sobotę (data, tydzień, jedna linijka podsumowania).
 
-- Tydzień 1: _w toku_
+- Tydzień 1 (2026-11): Git + TS podstawy, Decimal, raport portfela; quiz 7,65/10 — _ukończony_
+- Tydzień 2: _w toku_
 
 ---
 

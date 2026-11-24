@@ -387,22 +387,22 @@ To jest **narrowing** (zawężanie typu); szerzej w tygodniu 2. Otwórz `tsconfi
 
 Gałąź: `feature/decimal`.
 
-- [ ] **Ćwiczenie 1:** w `dzien4.ts` odtwórz 3 przykłady błędów zaokrągleń i opisz je w notatce własnymi słowami.
-- [ ] **Ćwiczenie 2:** zmień w `typy.ts` pola `price` i `commission` na typ `Decimal`. `quantity` zostaje `number`. Popraw `dane.ts` i funkcje, które przestały się kompilować (`npx tsc --noEmit` pokaże, które).
-- [ ] **Ćwiczenie 3:** `transactionValue(t: Transaction): Decimal` zwraca `quantity × price + commission`.
-- [ ] **Ćwiczenie 4:** `totalBuyCost(transactions, currency)` zwraca sumę kosztów zakupów w danej walucie jako `Decimal`. Dla `"USD"` wynik to `4873.41`.
-- [ ] **Ćwiczenie 5:** `findTransaction(transactions, id)` zwraca `Transaction | undefined`. Napisz kod, który go używa i obsługuje brak wyniku komunikatem "Nie znaleziono transakcji o id ...".
-- [ ] **Ćwiczenie 6:** merge `feature/decimal` do `main`.
+- [x] **Ćwiczenie 1:** w `dzien4.ts` odtwórz 3 przykłady błędów zaokrągleń i opisz je w notatce własnymi słowami.
+- [x] **Ćwiczenie 2:** zmień w `typy.ts` pola `price` i `commission` na typ `Decimal`. `quantity` zostaje `number`. Popraw `dane.ts` i funkcje, które przestały się kompilować (`npx tsc --noEmit` pokaże, które).
+- [x] **Ćwiczenie 3:** `transactionValue(t: Transaction): Decimal` zwraca `quantity × price + commission`.
+- [x] **Ćwiczenie 4:** `totalBuyCost(transactions, currency)` zwraca sumę kosztów zakupów w danej walucie jako `Decimal`. Dla `"USD"` wynik to `4873.41`.
+- [x] **Ćwiczenie 5:** `findTransaction(transactions, id)` zwraca `Transaction | undefined`. Napisz kod, który go używa i obsługuje brak wyniku komunikatem "Nie znaleziono transakcji o id ...".
+- [x] **Ćwiczenie 6:** merge `feature/decimal` do `main`.
 
 ### Kodowanie z AI (1h)
 
-- [ ] Tryb REVIEW na funkcjach z `Decimal`.
-- [ ] Tryb TUTOR: "Jakie są sposoby przechowywania kwot pieniędzy w aplikacjach (Decimal, liczby całkowite w groszach, numeric w bazie)? Porównaj wady i zalety."
-- [ ] Wypróbuj **checkpointy** w Cursorze: poproś agenta o drobną zmianę w kopii pliku, a potem cofnij ją przyciskiem przywracania w czacie. Porównaj z cofaniem w Gicie (`git restore`).
+- [x] Tryb REVIEW na funkcjach z `Decimal`.
+- [x] Tryb TUTOR: "Jakie są sposoby przechowywania kwot pieniędzy w aplikacjach (Decimal, liczby całkowite w groszach, numeric w bazie)? Porównaj wady i zalety."
+- [x] Wypróbuj **checkpointy** w Cursorze: poproś agenta o drobną zmianę w kopii pliku, a potem cofnij ją przyciskiem przywracania w czacie. Porównaj z cofaniem w Gicie (`git restore`).
 
 ### Zamknięcie dnia
 
-- [ ] Dziennik, 3 fiszki, commit.
+- [x] Dziennik, 3 fiszki, commit.
 
 ---
 
@@ -412,44 +412,44 @@ Gałąź: `feature/decimal`.
 
 **Kryteria akceptacji:**
 
-- [ ] Lista transakcji posortowana od najstarszej, w formacie: `2025-01-15 | KUPNO    | AAPL.US | 10 szt. | 234.40 USD`.
-- [ ] Ilość posiadana dla każdego instrumentu. Oczekiwane: `AAPL.US: 3`, `CDR.PL: 0`, `VWCE.DE: 5`, `MSFT.US: 3`.
-- [ ] Suma zainwestowana (kupna + prowizje) per waluta. Oczekiwane: `USD 4873.41`, `PLN 2430.00`, `EUR 1010.56`.
-- [ ] Funkcja `getTransactionsInMonth(transactions, year, month)`; w raporcie przykład dla marca 2025 (2 transakcje).
-- [ ] Kwoty sformatowane przez `Intl.NumberFormat` z właściwą walutą.
-- [ ] Kod podzielony na pliki: `typy.ts`, `dane.ts`, `obliczenia.ts`, `portfel.ts`.
-- [ ] `npx tsc --noEmit` bez błędów, zero `any`, kwoty wyłącznie jako `Decimal`.
+- [x] Lista transakcji posortowana od najstarszej, w formacie: `2025-01-15 | KUPNO    | AAPL.US | 10 szt. | 234.40 USD`.
+- [x] Ilość posiadana dla każdego instrumentu. Oczekiwane: `AAPL.US: 3`, `CDR.PL: 0`, `VWCE.DE: 5`, `MSFT.US: 3`.
+- [x] Suma zainwestowana (kupna + prowizje) per waluta. Oczekiwane: `USD 4873.41`, `PLN 2430.00`, `EUR 1010.56`.
+- [x] Funkcja `getTransactionsInMonth(transactions, year, month)`; w raporcie przykład dla marca 2025 (2 transakcje).
+- [x] Kwoty sformatowane przez `Intl.NumberFormat` z właściwą walutą.
+- [x] Kod podzielony na pliki: `typy.ts`, `dane.ts`, `obliczenia.ts`, `portfel.ts`.
+- [x] `npx tsc --noEmit` bez błędów, zero `any`, kwoty wyłącznie jako `Decimal`.
 
 **Kroki:**
 
-- [ ] Gałąź `feature/raport-portfela`.
-- [ ] Wersja ręczna (Cursor Tab wyłączony), z drabinką podpowiedzi, gdy utkniesz.
-- [ ] Tryb REVIEW i poprawki.
-- [ ] Tryb PAIR, najpierw w **Plan Mode**: "Dodaj do raportu średnią cenę zakupu dla każdego instrumentu". Zaakceptuj plan dopiero, gdy go rozumiesz. Uwaga: przy sprzedaży część zakupów "znika"; zobacz, jak AI to rozwiąże, i zapisz pytania. To wstęp do FIFO z tygodnia 3.
-- [ ] Merge do `main`, usuń gałąź.
+- [x] Gałąź `feature/raport-portfela`.
+- [x] Wersja ręczna (Cursor Tab wyłączony), z drabinką podpowiedzi, gdy utkniesz.
+- [x] Tryb REVIEW i poprawki.
+- [x] Tryb PAIR, najpierw w **Plan Mode**: "Dodaj do raportu średnią cenę zakupu dla każdego instrumentu". Zaakceptuj plan dopiero, gdy go rozumiesz. Uwaga: przy sprzedaży część zakupów "znika"; zobacz, jak AI to rozwiąże, i zapisz pytania. To wstęp do FIFO z tygodnia 3.
+- [x] Merge do `main`, usuń gałąź.
 
 ## Ścieżka AI tygodnia: podstawy Cursora
 
-- [ ] Przeczytaj w [dokumentacji Cursora](https://docs.cursor.com/) strony o trybach czatu, regułach (Rules) i kontekście (@-mentions).
-- [ ] Rozumiem różnicę: Ask, Agent, Plan oraz Tab.
-- [ ] Dopisz do [.cursor/rules/mentor.mdc](../.cursor/rules/mentor.mdc) jedną własną preferencję (np. "w przykładach używaj angielskich nazw zmiennych i polskich komentarzy") i sprawdź w nowym czacie, czy AI ją stosuje.
-- [ ] Użyj @-mention pliku w pytaniu, np. `@typy.ts wyjaśnij, czy ten model pozwoli zapisać dywidendę`.
+- [x] Przeczytaj w [dokumentacji Cursora](https://docs.cursor.com/) strony o trybach czatu, regułach (Rules) i kontekście (@-mentions).
+- [x] Rozumiem różnicę: Ask, Agent, Plan oraz Tab.
+- [x] Dopisz do [.cursor/rules/mentor.mdc](../.cursor/rules/mentor.mdc) jedną własną preferencję (np. "w przykładach używaj angielskich nazw zmiennych i polskich komentarzy") i sprawdź w nowym czacie, czy AI ją stosuje.
+- [x] Użyj @-mention pliku w pytaniu, np. `@typy.ts wyjaśnij, czy ten model pozwoli zapisać dywidendę`.
 
 ---
 
 ## Sobota: powtórka i retrospektywa
 
-- [ ] Quiz od AI (prompt w [01-WYTYCZNE.md](../01-WYTYCZNE.md)). Wynik: __/10
-- [ ] Powtórka wszystkich fiszek z tygodnia.
-- [ ] learngitbranching: powtórz poziomy 1-3 bez podpowiedzi.
-- [ ] Odhacz checkboxy tygodnia 1 w [00-PLAN-GLOWNY.md](../00-PLAN-GLOWNY.md) i dopisz linijkę w sekcji "Postęp".
-- [ ] Wypełnij retrospektywę poniżej.
+- [x] Quiz od AI (prompt w [01-WYTYCZNE.md](../01-WYTYCZNE.md)). Wynik: 8/10
+- [x] Powtórka wszystkich fiszek z tygodnia.
+- [x] learngitbranching: powtórz poziomy 1-3 bez podpowiedzi.
+- [x] Odhacz checkboxy tygodnia 1 w [00-PLAN-GLOWNY.md](../00-PLAN-GLOWNY.md) i dopisz linijkę w sekcji "Postęp".
+- [x] Wypełnij retrospektywę poniżej.
 - [ ] Wygeneruj plan tygodnia 2: w nowym czacie (tryb Agent) napisz "użyj skilla nowy-tydzien" albo `/nowy-tydzien`.
-- [ ] Commit: `Plan tygodnia 02`.
+- [x] Commit: `Plan tygodnia 02`.
 
 ### Retrospektywa
 
-- **Co zrozumiałem dobrze:**
-- **Co jest jeszcze niejasne (do przeniesienia):**
-- **Tempo (za wolno / w sam raz / za szybko):**
-- **Co zmienić w kolejnym tygodniu:**
+- **Co zrozumiałem dobrze:** Podstawy TS, współpraca z agentem
+- **Co jest jeszcze niejasne (do przeniesienia):** Troszkę skomplikowany jest dla mnie koncept branchowania, pewnie będziemy rozwijać temat w kolejnych etapach. Nie wiem jak to dokładnie sformułować, ale chciałbym lepiej zrozumieć jak na przykład usunąć zmiany wprowadzone jako feature, ogólnie praca z branchami. Jeśli będziemy to głębiej ogarniać w kolejnych etapach to nie wprowadzaj jakichś dodatkowych cwiczeń.
+- **Tempo (za wolno / w sam raz / za szybko):** Tempo w sam raz, zdecydowanie za mało czasu poświęcam projektowi. Muszę się poprawić.
+- **Co zmienić w kolejnym tygodniu:** Nic, wszystko jest dobrze
