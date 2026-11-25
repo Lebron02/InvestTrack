@@ -1,5 +1,6 @@
 import { transactions } from "./dane";
 import type { Transaction, TransactionType } from "./typy";
+import { groupBy } from "../tydzien-02/groupBy";
 
 function filterBySymbol(transactions: Transaction[], symbol: string): Transaction[] {
     const filteredArray = transactions.filter((transaction) => transaction.symbol === symbol)
@@ -25,21 +26,16 @@ function heldQuantity(transactions: Transaction[], symbol: string): number{
     return stockQuantity;
 }
 
-function groupBySymbol(transactions: Transaction[]): { [symbol: string]: Transaction[] } {
-    const groups: { [symbol: string]: Transaction[] } = {};
+function groupBySymbol(transactions: Transaction[]) {
+    return groupBy(transactions, (t) => t.symbol);
+}
 
-    for (const transaction of transactions) {
-        const { symbol } = transaction;
-        if (groups[symbol] === undefined) {
-            groups[symbol] = [];
-        }
-        groups[symbol].push(transaction);
-    }
-
-    return groups;
+function groupByCurency(transactions: Transaction[]) {
+    return groupBy(transactions, (t) => t.currency);
 }
 
 console.log(filterBySymbol(transactions, "AAPL.US"));
 console.log(getByType(transactions, "BUY"));
 console.log(heldQuantity(transactions, "AAPL.US"));
 console.log(groupBySymbol(transactions));
+console.log(groupByCurency(transactions));

@@ -19,10 +19,10 @@ Po tym tygodniu potrafię:
 
 ## Przygotowanie (przed poniedziałkiem)
 
-- [ ] Konto na [GitHub](https://github.com/) (jeśli jeszcze nie).
-- [ ] Zainstaluj [GitHub CLI](https://cli.github.com/) albo przygotuj się na tworzenie PR w przeglądarce.
-- [ ] W `cwiczenia/` załóż folder `tydzien-02` (albo kontynuuj strukturę jak w `tydzien-1`) i skopiuj / podepnij `tsconfig` + `decimal.js` według potrzeby.
-- [ ] Przeczytaj ponownie [dane-przyklad/README.md](../dane-przyklad/README.md) — wiesz, które wiersze CSV są celowo złe.
+- [x] Konto na [GitHub](https://github.com/) (jeśli jeszcze nie).
+- [x] Zainstaluj [GitHub CLI](https://cli.github.com/) albo przygotuj się na tworzenie PR w przeglądarce.
+- [x] W `cwiczenia/` załóż folder `tydzien-02` (albo kontynuuj strukturę jak w `tydzien-1`) i skopiuj / podepnij `tsconfig` + `decimal.js` według potrzeby.
+- [x] Przeczytaj ponownie [dane-przyklad/README.md](../dane-przyklad/README.md) — wiesz, które wiersze CSV są celowo złe.
 - [ ] Powtórz fiszki: `find` → `undefined`, `Decimal` niemutowalny, `type` vs `interface`.
 
 ---
@@ -77,20 +77,20 @@ function isBuy(
 
 Pracuj w `cwiczenia/tydzien-02/` (np. `dzien1.ts`). Możesz importować typy z `../tydzien-1/typy` albo skopiować potrzebne eksporty.
 
-- [ ] **Ćwiczenie 1:** funkcja `assertTransaction(value: unknown): asserts value is Transaction` **albo** `function isTransaction(value: unknown): value is Transaction` — sprawdź wymagane pola (bez pełnej walidacji Decimal na razie: wystarczy `typeof` / obecność kluczy). Przetestuj na obiekcie poprawnym i na `{ id: "x" }`.
-- [ ] **Ćwiczenie 2:** `safeFindById(transactions, id)` zwraca `Transaction | undefined`. Napisz `printTransactionPrice(id)`, które **nigdy** nie odwoła się do `.price` bez zawężenia; przy braku wypisz komunikat z id.
-- [ ] **Ćwiczenie 3:** `sumBuyValues(transactions): Decimal` — tylko `BUY`, użyj type guarda lub `t.type === "BUY"`. Dla danych z tygodnia 1 (USD łącznie kupna) porównaj z poprzednim `totalBuyCost` dla `"USD"` → `4873.41`.
-- [ ] **Ćwiczenie 4 (dla chętnych):** discriminated union `ParseResult = { ok: true; data: Transaction } | { ok: false; error: string }` i funkcja zwracająca ten typ.
+- [x] **Ćwiczenie 1:** funkcja `assertTransaction(value: unknown): asserts value is Transaction` **albo** `function isTransaction(value: unknown): value is Transaction` — sprawdź wymagane pola (bez pełnej walidacji Decimal na razie: wystarczy `typeof` / obecność kluczy). Przetestuj na obiekcie poprawnym i na `{ id: "x" }`.
+- [x] **Ćwiczenie 2:** `safeFindById(transactions, id)` zwraca `Transaction | undefined`. Napisz `printTransactionPrice(id)`, które **nigdy** nie odwoła się do `.price` bez zawężenia; przy braku wypisz komunikat z id.
+- [x] **Ćwiczenie 3:** `sumBuyValues(transactions): Decimal` — tylko `BUY`, użyj type guarda lub `t.type === "BUY"`. Dla danych z tygodnia 1 (USD łącznie kupna) porównaj z poprzednim `totalBuyCost` dla `"USD"` → `4873.41`.
+- [x] **Ćwiczenie 4 (dla chętnych):** discriminated union `ParseResult = { ok: true; data: Transaction } | { ok: false; error: string }` i funkcja zwracająca ten typ.
 
 ### Kodowanie z AI (1h)
 
-- [ ] Tryb REVIEW na ćwiczeniach 1–3.
-- [ ] Tryb TUTOR: "Czym różni się `unknown` od `any` i kiedy użyć type guarda `is`?"
-- [ ] Notatka w `notatki/`: narrowing własnymi słowami + przykład z `find`.
+- [x] Tryb REVIEW na ćwiczeniach 1–3.
+- [x] Tryb TUTOR: "Czym różni się `unknown` od `any` i kiedy użyć type guarda `is`?"
+- [x] Notatka w `notatki/`: narrowing własnymi słowami + przykład z `find`.
 
 ### Zamknięcie dnia
 
-- [ ] Dziennik, 3 fiszki, commit.
+- [x] Dziennik, 3 fiszki, commit.
 
 ---
 

@@ -5,6 +5,38 @@ Wpis codziennie na koniec dnia, ok. 5 minut. Najnowszy wpis na górze.
 Szablon:
 
 ```markdown
+## 25-11-2026 (tydzień 02, dzień 2)
+
+- **Co zrobiłem:**
+Generic types
+- **Co zrozumiałem (własnymi słowami):**
+Typy generyczne pozwalają na dynamiczne zarządzanie typami, dając możliwość wewnątrz funkcji do różnych działań w zależności od typu. Istnieje też możliwość dostosowania zwracanego typu do typu, który otrzymaliśmy na wejściu funkcji 
+- **Czego nie rozumiem / pytania na jutro:**
+Chciałbym powtórzyć generyki, oraz Partial i Record.
+- **Ocena dnia (1-5):** energia: 4, zrozumienie: 4
+
+## 24-11-2026 (tydzień 02, dzień 1)
+
+- **Co zrobiłem:**
+Nauczyłem się type narrowingu, type guardów, unknown
+- **Co zrozumiałem (własnymi słowami):**
+Type narrowing pozwala na zawężanie unii, type guard jest narzędziem umożliwiającym type narrowing
+- **Czego nie rozumiem / pytania na jutro:**
+
+- **Ocena dnia (1-5):** energia: 4, zrozumienie: 4
+
+
+## 24-11-2026 (tydzień 01, dzień 5)
+
+- **Co zrobiłem:**
+Podsumowanie tygodnia
+- **Co zrozumiałem (własnymi słowami):**
+Nie pamiętam XD
+- **Czego nie rozumiem / pytania na jutro:**
+Brak
+- **Ocena dnia (1-5):** energia: 5, zrozumienie: 4
+
+
 ## 20-11-2026 (tydzień 01, dzień 4)
 
 - **Co zrobiłem:**
