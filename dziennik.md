@@ -16,6 +16,7 @@ Chciałbym powtórzyć generyki, oraz Partial, Record, Omit, Required. Poćwiczy
 
 - **Co zrobiłem:**
 Generic types 1267
+
 - **Co zrozumiałem (własnymi słowami):**
 Typy generyczne pozwalają na dynamiczne zarządzanie typami, dając możliwość wewnątrz funkcji do różnych działań w zależności od typu. Istnieje też możliwość dostosowania zwracanego typu do typu, który otrzymaliśmy na wejściu funkcji 
 - **Czego nie rozumiem / pytania na jutro:**
