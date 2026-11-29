@@ -2,9 +2,16 @@
 
 Wpis codziennie na koniec dnia, ok. 5 minut. Najnowszy wpis na górze.
 
-Szablon:
+## 29-11-2026 (tydzień 02, dzień 3)
 
-```markdown
+- **Co zrobiłem:**
+Klasy, utility types
+- **Co zrozumiałem (własnymi słowami):**
+Klasy pozwalają tworzyć niezależne instancje tego samego kodu. Utility types pozwalają lepiej definiować typy wartości którymi zarządzamy w kodzie
+- **Czego nie rozumiem / pytania na jutro:**
+Chciałbym powtórzyć generyki, oraz Partial, Record, Omit, Required. Poćwiczyć klasy
+- **Ocena dnia (1-5):** energia: 4, zrozumienie: 4
+
 ## 25-11-2026 (tydzień 02, dzień 2)
 
 - **Co zrobiłem:**
@@ -76,6 +83,5 @@ Absolutne podstawy dodawania plików do repozytorium, możliwość śledzenia zm
 - **Czego nie rozumiem / pytania na jutro:**
 Wszystko git
 - **Ocena dnia (1-5):** energia: 5, zrozumienie: 4
-```
 
 ---
