@@ -2,13 +2,21 @@
 
 Wpis codziennie na koniec dnia, ok. 5 minut. Najnowszy wpis na górze.
 
-Szablon:
+## 29-11-2026 (tydzień 02, dzień 3)
 
-```markdown
+- **Co zrobiłem:**
+Klasy, utility types
+- **Co zrozumiałem (własnymi słowami):**
+Klasy pozwalają tworzyć niezależne instancje tego samego kodu. Utility types pozwalają lepiej definiować typy wartości którymi zarządzamy w kodzie
+- **Czego nie rozumiem / pytania na jutro:**
+Chciałbym powtórzyć generyki, oraz Partial, Record, Omit, Required. Poćwiczyć klasy
+- **Ocena dnia (1-5):** energia: 4, zrozumienie: 4
+
 ## 25-11-2026 (tydzień 02, dzień 2)
 
 - **Co zrobiłem:**
-Generic types 12345
+Generic types 1267
+
 - **Co zrozumiałem (własnymi słowami):**
 Typy generyczne pozwalają na dynamiczne zarządzanie typami, dając możliwość wewnątrz funkcji do różnych działań w zależności od typu. Istnieje też możliwość dostosowania zwracanego typu do typu, który otrzymaliśmy na wejściu funkcji 
 - **Czego nie rozumiem / pytania na jutro:**
@@ -76,6 +84,5 @@ Absolutne podstawy dodawania plików do repozytorium, możliwość śledzenia zm
 - **Czego nie rozumiem / pytania na jutro:**
 Wszystko git
 - **Ocena dnia (1-5):** energia: 5, zrozumienie: 4
-```
 
 ---
