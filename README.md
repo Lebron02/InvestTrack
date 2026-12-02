@@ -1,6 +1,6 @@
 # InvestTrack — nauka pod praktyki
 
-Repozytorium służy do **rozwoju umiejętności** przed praktykami / pracą juniorską. Nie jest gotowym produktem produkcyjnym — to świadoma ścieżka nauki oparta o jeden projekt przewodni.
+Repozytorium służy do **rozwoju umiejętności** przed praktykami. Nie jest gotowym produktem produkcyjnym - to świadoma ścieżka nauki oparta o jeden projekt przewodni.
 
 ## Po co to repo
 
@@ -11,7 +11,7 @@ Buduję aplikację **InvestTrack** (import transakcji z brokera XTB, portfel, ku
 - **Angular**,
 - **SQL** i praca z Gitem jak w zespole (gałęzie, PR, konflikty).
 
-Cel: rozumieć kod, który piszę, a nie tylko „żeby się kompilowało” — oraz mieć w portfolio spójny projekt domenowy zamiast luźnych snippetów.
+Cel: rozumieć kod, który piszę, a nie tylko „żeby się kompilowało” - oraz mieć w portfolio spójny projekt domenowy zamiast luźnych snippetów.
 
 ## Stan na dziś
 
@@ -40,7 +40,7 @@ npx tsc --noEmit
 
 ## Uwagi
 
-- Wyliczenia podatkowe mają charakter **edukacyjny** i nie są poradą podatkową — reguły należy weryfikować na [podatki.gov.pl](https://www.podatki.gov.pl/).
+- Wyliczenia podatkowe mają charakter **edukacyjny**.
 - W repozytorium nie ma prawdziwych danych z rachunku maklerskiego — tylko przykłady z `dane-przyklad/`.
 
 ---
