@@ -131,20 +131,20 @@ bySymbol(transactions, "AAPL.US");
 
 ### Kodowanie ręczne (1,5h)
 
-- [ ] **Ćwiczenie 1:** `last<T>(items: T[]): T | undefined`.
-- [ ] **Ćwiczenie 2:** `groupBy<T, K extends string>(items: T[], keyFn: (item: T) => K): Record<K, T[]>` — uproszczona wersja; dla transakcji `keyFn: t => t.symbol` (możesz na start zwrócić `Partial<Record<string, T[]>>`, jeśli `Record<K, T[]>` za trudne).
-- [ ] **Ćwiczenie 3:** `pluck<T, K extends keyof T>(items: T[], key: K): T[K][]` — np. lista wszystkich `symbol` z transakcji. Oczekiwane: tablica stringów długości liczby transakcji.
-- [ ] **Ćwiczenie 4 (chętni):** `uniqueById<T extends { id: number }>(items: T[]): T[]` — pierwsze wystąpienie danego `id` wygrywa (przyda się przy CSV).
+- [x] **Ćwiczenie 1:** `last<T>(items: T[]): T | undefined`.
+- [x] **Ćwiczenie 2:** `groupBy<T, K extends string>(items: T[], keyFn: (item: T) => K): Record<K, T[]>` — uproszczona wersja; dla transakcji `keyFn: t => t.symbol` (możesz na start zwrócić `Partial<Record<string, T[]>>`, jeśli `Record<K, T[]>` za trudne).
+- [x] **Ćwiczenie 3:** `pluck<T, K extends keyof T>(items: T[], key: K): T[K][]` — np. lista wszystkich `symbol` z transakcji. Oczekiwane: tablica stringów długości liczby transakcji.
+- [x] **Ćwiczenie 4 (chętni):** `uniqueById<T extends { id: number }>(items: T[]): T[]` — pierwsze wystąpienie danego `id` wygrywa (przyda się przy CSV).
 
 ### Kodowanie z AI (1h)
 
-- [ ] REVIEW ćwiczeń.
-- [ ] PAIR: "Zrefaktoruj `groupBySymbol` z tygodnia 1 do wersji generycznej `groupBy`." Przeczytaj diff; zapisz, czy AI nie wstawiło `any`.
-- [ ] Notatka: generyki własnymi słowami (analogia do propsów generycznych / `useState<T>`).
+- [x] REVIEW ćwiczeń.
+- [x] PAIR: "Zrefaktoruj `groupBySymbol` z tygodnia 1 do wersji generycznej `groupBy`." Przeczytaj diff; zapisz, czy AI nie wstawiło `any`.
+- [x] Notatka: generyki własnymi słowami (analogia do propsów generycznych / `useState<T>`).
 
 ### Zamknięcie dnia
 
-- [ ] Dziennik, 3 fiszki, commit.
+- [x] Dziennik, 3 fiszki, commit.
 
 ---
 
@@ -194,20 +194,20 @@ class PortfolioPosition {
 
 ### Kodowanie ręczne (1,5h)
 
-- [ ] **Ćwiczenie 1:** zdefiniuj `type TransactionPreview = Pick<Transaction, "id" | "symbol" | "type" | "quantity">` i funkcję `toPreview(t: Transaction): TransactionPreview`.
-- [ ] **Ćwiczenie 2:** `type TransactionDraft = Omit<Transaction, "id" | "executedAt"> & { executedAt?: Date }` — obiekt draftu bez `id`; funkcja `withId(draft, id): Transaction` uzupełnia `id` i domyślną datę.
-- [ ] **Ćwiczenie 3:** klasa `CashBalance` z metodami `deposit(amount: Decimal)` i `withdraw(amount: Decimal)` (withdraw nie schodzi poniżej 0 — zwróć `boolean` sukcesu). Start: `new Decimal("1000")`; po `withdraw("100")` saldo `"900"`.
-- [ ] **Ćwiczenie 4:** przenieś helpery dnia 1–2 do `utils.ts` / `guards.ts` z `export`; zaimportuj w pliku dnia. Zero `any`.
+- [x] **Ćwiczenie 1:** zdefiniuj `type TransactionPreview = Pick<Transaction, "id" | "symbol" | "type" | "quantity">` i funkcję `toPreview(t: Transaction): TransactionPreview`.
+- [x] **Ćwiczenie 2:** `type TransactionDraft = Omit<Transaction, "id" | "executedAt"> & { executedAt?: Date }` — obiekt draftu bez `id`; funkcja `withId(draft, id): Transaction` uzupełnia `id` i domyślną datę.
+- [x] **Ćwiczenie 3:** klasa `CashBalance` z metodami `deposit(amount: Decimal)` i `withdraw(amount: Decimal)` (withdraw nie schodzi poniżej 0 — zwróć `boolean` sukcesu). Start: `new Decimal("1000")`; po `withdraw("100")` saldo `"900"`.
+- [x] **Ćwiczenie 4:** przenieś helpery dnia 1–2 do `utils.ts` / `guards.ts` z `export`; zaimportuj w pliku dnia. Zero `any`.
 
 ### Kodowanie z AI (1h)
 
-- [ ] REVIEW klas i utility types.
-- [ ] TUTOR: "Kiedy klasa, a kiedy sam interfejs + funkcje?"
-- [ ] Notatka: `Pick`/`Omit` na przykładzie transakcji.
+- [x] REVIEW klas i utility types.
+- [x] TUTOR: "Kiedy klasa, a kiedy sam interfejs + funkcje?"
+- [x] Notatka: `Pick`/`Omit` na przykładzie transakcji.
 
 ### Zamknięcie dnia
 
-- [ ] Dziennik, 3 fiszki, commit.
+- [x] Dziennik, 3 fiszki, commit.
 
 ---
 
@@ -246,20 +246,20 @@ git push -u origin feature/demo-pr
 
 ### Kodowanie ręczne (1,5h)
 
-- [ ] **Ćwiczenie 1:** utwórz repozytorium na GitHub (puste lub z README). Podłącz `origin`, wypchnij `main`. Nie commituej sekretów (`.env`); sprawdź `.gitignore`.
-- [ ] **Ćwiczenie 2:** gałąź `feature/tydzien-02-git`, mały commit (np. linia w `dziennik.md` albo `README` w `cwiczenia/tydzien-02`), `push`, otwórz PR do `main`, zmerge’uj (przez UI lub `gh pr merge`).
-- [ ] **Ćwiczenie 3 (konflikt):** na `main` zmień tę samą linię co na innej gałęzi `feature/conflict-demo`; zrób PR / merge lokalny i **ręcznie** rozwiąż konflikt (zostaw jedną sensowną wersję), commit.
-- [ ] **Ćwiczenie 4:** po merge usuń lokalną gałąź `git branch -d ...`. Zobacz `git log --oneline --graph --all`. (Opcjonalnie usuń zdalną: `git push origin --delete ...`.)
+- [x] **Ćwiczenie 1:** utwórz repozytorium na GitHub (puste lub z README). Podłącz `origin`, wypchnij `main`. Nie commituej sekretów (`.env`); sprawdź `.gitignore`.
+- [x] **Ćwiczenie 2:** gałąź `feature/tydzien-02-git`, mały commit (np. linia w `dziennik.md` albo `README` w `cwiczenia/tydzien-02`), `push`, otwórz PR do `main`, zmerge’uj (przez UI lub `gh pr merge`).
+- [x] **Ćwiczenie 3 (konflikt):** na `main` zmień tę samą linię co na innej gałęzi `feature/conflict-demo`; zrób PR / merge lokalny i **ręcznie** rozwiąż konflikt (zostaw jedną sensowną wersję), commit.
+- [x] **Ćwiczenie 4:** po merge usuń lokalną gałąź `git branch -d ...`. Zobacz `git log --oneline --graph --all`. (Opcjonalnie usuń zdalną: `git push origin --delete ...`.)
 
 ### Kodowanie z AI (1h)
 
-- [ ] Ask: wklej fragment konfliktu (bez sekretów) i poproś o wyjaśnienie znaczników `<<<<<<<` — **sam** wybierz finalną treść.
-- [ ] Przeczytaj docs Cursora o kontekście (@-mentions) — przygotowanie pod ścieżkę AI soboty / dnia.
-- [ ] Notatka: `push` / `pull` / PR własnymi słowami.
+- [x] Ask: wklej fragment konfliktu (bez sekretów) i poproś o wyjaśnienie znaczników `<<<<<<<` — **sam** wybierz finalną treść.
+- [x] Przeczytaj docs Cursora o kontekście (@-mentions) — przygotowanie pod ścieżkę AI soboty / dnia.
+- [x] Notatka: `push` / `pull` / PR własnymi słowami.
 
 ### Zamknięcie dnia
 
-- [ ] Dziennik, 3 fiszki, commit **i** `push` (jeśli remote gotowy).
+- [x] Dziennik, 3 fiszki, commit **i** `push` (jeśli remote gotowy).
 
 ---
 
@@ -269,23 +269,23 @@ git push -u origin feature/demo-pr
 
 **Kryteria akceptacji:**
 
-- [ ] Wejście: ścieżka do CSV (na start możesz hardkodować ścieżkę względną do `dane-przyklad/xtb-przyklad.csv`).
-- [ ] Separator `;`, nagłówek pominięty.
-- [ ] Poprawne wiersze → `Transaction` z `Decimal` dla `price` i `commission`, `type` zmapowany `KUPNO`→`BUY`, `SPRZEDAZ`→`SELL`, `executedAt` jako `Date`.
-- [ ] Odrzucone wiersze zebrane w tablicy `{ lineNumber: number; reason: string }[]` (lub podobny kształt).
-- [ ] Obsłuż celowe błędy z pliku: brak ceny, zła data (miesiąc 13), duplikat `id`, nieznany typ (`PRZELEW`).
-- [ ] Liczba poprawnych transakcji: **8** (jak w ręcznym `dane.ts` z tygodnia 1).
-- [ ] `npx tsc --noEmit` bez błędów, zero `any`, kwoty tylko `Decimal`.
-- [ ] Kod w `cwiczenia/tydzien-02/` (np. `parse-xtb.ts`, ewentualnie `csv.ts` / `validate.ts`).
+- [x] Wejście: ścieżka do CSV (na start możesz hardkodować ścieżkę względną do `dane-przyklad/xtb-przyklad.csv`).
+- [x] Separator `;`, nagłówek pominięty.
+- [x] Poprawne wiersze → `Transaction` z `Decimal` dla `price` i `commission`, `type` zmapowany `KUPNO`→`BUY`, `SPRZEDAZ`→`SELL`, `executedAt` jako `Date`.
+- [x] Odrzucone wiersze zebrane w tablicy `{ lineNumber: number; reason: string }[]` (lub podobny kształt).
+- [x] Obsłuż celowe błędy z pliku: brak ceny, zła data (miesiąc 13), duplikat `id`, nieznany typ (`PRZELEW`).
+- [x] Liczba poprawnych transakcji: **8** (jak w ręcznym `dane.ts` z tygodnia 1).
+- [x] `npx tsc --noEmit` bez błędów, zero `any`, kwoty tylko `Decimal`.
+- [x] Kod w `cwiczenia/tydzien-02/` (np. `parse-xtb.ts`, ewentualnie `csv.ts` / `validate.ts`).
 
 **Kroki:**
 
-- [ ] Gałąź `feature/parser-xtb-csv`.
-- [ ] Wersja ręczna (Tab wyłączony); drabinka podpowiedzi, gdy utkniesz.
-- [ ] REVIEW AI i poprawki.
-- [ ] PAIR (najpierw Plan Mode): "Dodaj podsumowanie importu: liczba OK / liczba błędów / lista powodów zliczona per reason." Zaakceptuj plan dopiero, gdy go rozumiesz.
-- [ ] Pull Request na GitHub → review (możesz poprosić AI o review diffu) → merge do `main`.
-- [ ] Usuń scaloną gałąź lokalnie (i opcjonalnie zdalnie).
+- [x] Gałąź `feature/parser-xtb-csv`.
+- [x] Wersja ręczna (Tab wyłączony); drabinka podpowiedzi, gdy utkniesz.
+- [x] REVIEW AI i poprawki.
+- [x] PAIR (najpierw Plan Mode): "Dodaj podsumowanie importu: liczba OK / liczba błędów / lista powodów zliczona per reason." Zaakceptuj plan dopiero, gdy go rozumiesz.
+- [x] Pull Request na GitHub → review (możesz poprosić AI o review diffu) → merge do `main`.
+- [x] Usuń scaloną gałąź lokalnie (i opcjonalnie zdalnie).
 
 **Uwagi:**
 
@@ -297,16 +297,16 @@ git push -u origin feature/demo-pr
 
 **Temat:** okno kontekstu, tokeny, @-mentions, kiedy nowy czat
 
-- [ ] Przeczytaj w [docs.cursor.com](https://docs.cursor.com/) fragmenty o kontekście czatu i @-mentions.
-- [ ] Przeczytaj w [01-WYTYCZNE.md](../01-WYTYCZNE.md) sekcję „Higiena kontekstu i tokenów”.
-- [ ] Ćwiczenie: w **nowym** czacie wklej 5-punktowe podsumowanie tygodnia 1 + `@typy.ts` z pytaniem o rozszerzenie modelu o dywidendę (bez wklejania całego folderu).
-- [ ] Notatka: kiedy zaczynam nowy czat i dlaczego @-mention jest lepszy niż wklejenie 500 linii.
+- [x] Przeczytaj w [docs.cursor.com](https://docs.cursor.com/) fragmenty o kontekście czatu i @-mentions.
+- [x] Przeczytaj w [01-WYTYCZNE.md](../01-WYTYCZNE.md) sekcję „Higiena kontekstu i tokenów”.
+- [x] Ćwiczenie: w **nowym** czacie wklej 5-punktowe podsumowanie tygodnia 1 + `@typy.ts` z pytaniem o rozszerzenie modelu o dywidendę (bez wklejania całego folderu).
+- [x] Notatka: kiedy zaczynam nowy czat i dlaczego @-mention jest lepszy niż wklejenie 500 linii.
 
 ---
 
 ## Sobota: powtórka i retrospektywa
 
-- [ ] Quiz od AI (prompt w [01-WYTYCZNE.md](../01-WYTYCZNE.md)). Wynik: __/10
+- [ ] Quiz od AI (prompt w [01-WYTYCZNE.md](../01-WYTYCZNE.md)). Wynik: 8/10
 - [ ] Powtórka fiszek z tygodni 1–2 (zwłaszcza narrowing i Git remote).
 - [ ] learngitbranching: poziomy z remote / PR jeśli są w sekcji po „Wstępie” — według dostępnych poziomów; nie blokuj soboty, jeśli UI się zmienił.
 - [ ] Odhacz checkboxy tygodnia 2 w [00-PLAN-GLOWNY.md](../00-PLAN-GLOWNY.md) i dopisz linijkę w „Postęp”.
@@ -317,6 +317,10 @@ git push -u origin feature/demo-pr
 ### Retrospektywa
 
 - **Co zrozumiałem dobrze:**
+Dużo dało mi ćwiczenie z parsowaniem plików. Było to coś nowego. Reszta ok.
 - **Co jest jeszcze niejasne (do przeniesienia):**
+Chciałby przećwiczyć jeszcze Partial<Record<string, number>>
 - **Tempo (za wolno / w sam raz / za szybko):**
+W sam raz
 - **Co zmienić w kolejnym tygodniu:**
+Nic, git jest
