@@ -1,4 +1,4 @@
-import { validateImport, ImportError } from '../tydzien-02/csv'
+import { validateImport, type ImportError } from '../tydzien-02/csv'
 import { transactions } from "../tydzien-1/dane";
 
 async function delayMs(ms: number): Promise<void> {
